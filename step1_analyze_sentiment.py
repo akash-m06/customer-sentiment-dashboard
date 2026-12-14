@@ -1,4 +1,4 @@
-"""STEP 1 - Add a sentiment label to every review (beginner friendly).
+""" Add a sentiment label to every review (beginner friendly).
 
 We use VADER, a ready-made tool that reads English text and gives a score
 from -1 (very negative) to +1 (very positive). No training needed!
