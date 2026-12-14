@@ -1,4 +1,4 @@
-"""STEP 2 - Interactive Customer Sentiment Dashboard (Streamlit).
+""" Interactive Customer Sentiment Dashboard (Streamlit).
 Run with:  streamlit run dashboard.py
 """
 import re
